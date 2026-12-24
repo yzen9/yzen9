@@ -38,8 +38,7 @@ Built with C++, Qt 6 and QML. Based on the open-source [OpenVR Advanced Settings
 
 | Project | What it is |
 |---|---|
-| **LyzeCord** | Custom Discord client launcher based on an EquiBop fork, with ideas from LightCord and LegCord. |
-| **Modular Discord Bot** | Discord.js v14 bot with 60+ slash commands, five permission tiers, custom API integrations and a companion OAuth2 server. |
+| **Pico 4 Sleep Workaround** | Windows app that keeps PICO headsets awake over USB or Wi-Fi ADB, with a background mode and auto-stop. Based on ryium's original tool. |
 | **[yzen.me](https://yzen.me)** | My portfolio and development hub. |
 | **Homelab** | Self-hosted apps and APIs on Proxmox, Docker and Debian, with DNS management, automation and monitoring. |
 
